@@ -14,15 +14,15 @@ x install design-extract
 
 ## Code insight
 
-Total: **248,952** lines of code across **1196** files in the top 5 languages.
+Total: **578,238** lines of code across **4040** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 109,033 | 0 | 0 | 367 |
-| JavaScript | 57,841 | 6,240 | 4,663 | 438 |
-| Html | 42,080 | 362 | 7,652 | 149 |
-| Css | 32,842 | 1,857 | 1,485 | 218 |
-| Swift | 1,349 | 168 | 144 | 24 |
+| Json | 229,453 | 0 | 0 | 1059 |
+| JavaScript | 181,668 | 16,368 | 14,710 | 1637 |
+| Tsx | 68,926 | 6,635 | 5,563 | 614 |
+| Html | 46,876 | 384 | 7,680 | 479 |
+| Css | 36,487 | 2,132 | 1,783 | 251 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **248,952** lines of code across **1196** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v13.3.2` (2026-09-23)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 5,276 · **Forks**: 437 · **Open issues**: 44 · **Contributors**: 11
+- **Stars**: 5,294 · **Forks**: 438 · **Open issues**: 44 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 165 · **Open PRs**: 3 · **Closed issues**: 26 · **Open issues**: 18 · **Commits**: 465
+- **Releases**: 36 · **Merged PRs**: 168 · **Open PRs**: 2 · **Closed issues**: 26 · **Open issues**: 18 · **Commits**: 1167
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 11 | 1 | 0 | 2 | 10 |
-| last60d | 2026-10-07 | 0 | 23 | 3 | 0 | 3 | 28 |
-| 90d | 2026-09-07 | 3 | 33 | 3 | 1 | 3 | 63 |
-| last180d | 2026-06-09 | 4 | 77 | 3 | 2 | 4 | 204 |
-| 360d | 2025-12-11 | 36 | 163 | 3 | 26 | 18 | 398 |
-| last720d | 2024-12-16 | 36 | 163 | 3 | 26 | 18 | 465 |
+| 30d | 2026-11-08 | 0 | 13 | 1 | 0 | 2 | 93 |
+| last60d | 2026-10-09 | 0 | 23 | 2 | 0 | 3 | 642 |
+| 90d | 2026-09-09 | 3 | 35 | 2 | 1 | 3 | 677 |
+| last180d | 2026-06-11 | 4 | 80 | 2 | 2 | 4 | 818 |
+| 360d | 2025-12-13 | 36 | 166 | 2 | 26 | 18 | 1012 |
+| last720d | 2024-12-18 | 36 | 166 | 2 | 26 | 18 | 1167 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for design-extract lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:16:27Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:55:04Z._
