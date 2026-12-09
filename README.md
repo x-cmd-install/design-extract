@@ -33,26 +33,26 @@ Total: **578,238** lines of code across **4040** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v13.3.2` (2026-09-23)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 5,294 · **Forks**: 438 · **Open issues**: 44 · **Contributors**: 11
+- **Stars**: 5,300 · **Forks**: 439 · **Open issues**: 44 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 168 · **Open PRs**: 2 · **Closed issues**: 26 · **Open issues**: 18 · **Commits**: 1167
+- **Releases**: 36 · **Merged PRs**: 169 · **Open PRs**: 2 · **Closed issues**: 27 · **Open issues**: 17 · **Commits**: 1169
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 13 | 1 | 0 | 2 | 93 |
-| last60d | 2026-10-09 | 0 | 23 | 2 | 0 | 3 | 642 |
-| 90d | 2026-09-09 | 3 | 35 | 2 | 1 | 3 | 677 |
-| last180d | 2026-06-11 | 4 | 80 | 2 | 2 | 4 | 818 |
-| 360d | 2025-12-13 | 36 | 166 | 2 | 26 | 18 | 1012 |
-| last720d | 2024-12-18 | 36 | 166 | 2 | 26 | 18 | 1167 |
+| 30d | 2026-11-09 | 0 | 14 | 1 | 0 | 2 | 94 |
+| last60d | 2026-10-10 | 0 | 24 | 2 | 1 | 2 | 643 |
+| 90d | 2026-09-10 | 3 | 35 | 2 | 2 | 2 | 678 |
+| last180d | 2026-06-12 | 4 | 78 | 2 | 3 | 3 | 819 |
+| 360d | 2025-12-14 | 36 | 167 | 2 | 27 | 17 | 1013 |
+| last720d | 2024-12-19 | 36 | 167 | 2 | 27 | 17 | 1169 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for design-extract lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:55:04Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:42Z._
