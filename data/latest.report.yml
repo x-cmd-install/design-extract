@@ -7,7 +7,7 @@ about:
   latestVersion: "v13.3.2"
   latestRelease: "v13.3.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:33:43Z
+  collectedAt: 2027-01-02T05:52:49Z
 timeline:
   created: 2026-04-15
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-09-23
   lastPrerelease: 
 popularity:
-  star: 5451
+  star: 5458
   watcher: 16
-  fork: 448
+  fork: 449
   release: 36
   contributor: 12
-  pullRequest: 182
+  pullRequest: 183
   issue: 46
 language:
   JavaScript: 10010405
@@ -37,15 +37,15 @@ language:
 totalBytes: 22299964
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 2
-    openPR: 3
+    openPR: 4
     closedIssue: 0
     openIssue: 1
     commit: 79
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 17
     openPR: 4
@@ -53,47 +53,47 @@ recent:
     openIssue: 3
     commit: 259
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 27
-    openPR: 4
+    openPR: 5
     closedIssue: 1
     openIssue: 3
     commit: 648
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 4
     mergedPR: 41
-    openPR: 4
+    openPR: 5
     closedIssue: 3
     openIssue: 5
     commit: 699
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 36
     mergedPR: 167
-    openPR: 4
+    openPR: 5
     closedIssue: 27
     openIssue: 19
     commit: 1014
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 36
     mergedPR: 167
-    openPR: 4
+    openPR: 5
     closedIssue: 27
     openIssue: 19
     commit: 1170
 total:
   release: 36
   mergedPR: 169
-  openPR: 4
+  openPR: 5
   closedIssue: 27
   openIssue: 19
   commit: 1170
 ---
 path: /home/runner/.x-repo/github.com/Manavarya09/design-extract
-collectedAt: 2027-01-01T06:33:49Z
+collectedAt: 2027-01-02T05:52:54Z
 loc:
   Json:
     code: 229453
